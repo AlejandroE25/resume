@@ -19,7 +19,7 @@
 #entry(
   [Engineering Undeclared],
   place: [University of Illinois Urbana-Champaign],
-  note: [Cumulative GPA 3.72 / 4.00],
+  note: [Cumulative GPA 3.57 / 4.00],
   date: [Expected May 2029],
 )[]
 
