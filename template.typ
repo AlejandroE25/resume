@@ -49,7 +49,7 @@
 })
 
 // The αη monogram in a ring, after the site's favicon.
-#let monogram(size: 34pt) = box(
+#let monogram(size: 44pt) = box(
   width: size, height: size, radius: 50%, stroke: 1.6pt + purple, inset: 0pt,
   align(center + horizon, text(size: size * 0.42, style: "italic", fill: purple, baseline: -0.04em)[αη]),
 )
